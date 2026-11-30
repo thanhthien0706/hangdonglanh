@@ -1,0 +1,125 @@
+/* Overrides for the static build. Loaded last. */
+
+/* Links whose target is not part of this project */
+a.is-unlinked { cursor: default; }
+
+.fs-locked, .fs-locked body { overflow: hidden; }
+
+/* Popups */
+.mfp-wrap { position: fixed; overflow: auto; }
+.mfp-content { opacity: 1; visibility: visible; }
+.mfp-close { cursor: pointer; }
+.off-canvas .mfp-content { transform: none; opacity: 1; }
+.fs-zoom { max-width: 92vw; max-height: 90vh; }
+
+/* "Added to cart" popup */
+.stf-added-popup {
+  position: relative;
+  box-sizing: border-box;
+  width: min(420px, calc(100vw - 32px));
+  padding: 28px 24px 24px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .25);
+  text-align: left;
+  animation: stf-pop .25s ease-out;
+}
+@keyframes stf-pop { from { opacity: 0; transform: translateY(12px) scale(.97); } }
+.stf-added-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  min-height: 0;
+  margin: 0;
+  padding: 4px 8px;
+  border: 0;
+  background: none;
+  color: #999;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+.stf-added-close:hover { color: #333; }
+.stf-added-title { margin: 0 0 16px; color: var(--fs-color-success, #627d47); font-size: 1.15em; font-weight: 700; }
+.stf-added-item { display: flex; gap: 14px; align-items: center; padding-bottom: 14px; border-bottom: 1px solid #ececec; }
+.stf-added-item img { flex-shrink: 0; width: 80px; height: 80px; object-fit: cover; border-radius: 4px; background: #f3f3f3; }
+.stf-added-name { margin: 0 0 4px; font-weight: 600; line-height: 1.35; }
+.stf-added-qty { margin: 0; color: #666; }
+.stf-added-total { display: flex; justify-content: space-between; margin: 12px 0 18px; }
+.stf-added-wrap .mfp-container { padding: 16px; }
+.stf-added-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.stf-added-actions .button {
+  display: flex;
+  flex: 1 1 140px;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 12px;
+  font-size: .85em;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+/* Sliders: the track stays in normal flow so it gives the slider its height */
+.flickity-enabled > .flickity-viewport { height: auto; }
+.flickity-enabled > .flickity-viewport > .flickity-slider { position: static; height: auto; }
+
+/* Sliders: native horizontal scrolling */
+.slider:not(.flickity-enabled) { overflow-x: auto; }
+/* no overflow override: the theme clips the arrows' shadow with .slider-nav-reveal { overflow: hidden } */
+.flickity-enabled.fs-scroll { display: block; white-space: normal; }
+.fs-scroll > .flickity-viewport {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.fs-scroll > .flickity-viewport::-webkit-scrollbar { display: none; }
+.fs-scroll > .flickity-viewport > .flickity-slider { display: flex; align-items: stretch; width: 100%; }
+.fs-scroll > .flickity-viewport > .flickity-slider > * { flex-shrink: 0; scroll-snap-align: start; }
+.product-gallery-slider.fs-scroll > .flickity-viewport > .flickity-slider { align-items: flex-start; }
+.product-gallery-slider.fs-scroll .slide { width: 100%; }
+.product-thumbnails .col { cursor: pointer; }
+
+/* Blog post cards in a slider: equal height, "Xem thêm" button aligned at the bottom */
+.fs-scroll .flickity-slider > .post-item { display: flex; }
+.fs-scroll .flickity-slider > .post-item > .col-inner { display: flex; flex-direction: column; width: 100%; }
+.fs-scroll .post-item .box-blog-post { display: flex; flex: 1; flex-direction: column; }
+/* the theme centres .box-image with auto margins, which would shrink it to 0 width in a flex column */
+.fs-scroll .post-item .box-blog-post > .box-image { width: 100%; flex-shrink: 0; }
+.fs-scroll .post-item .box-blog-post > .box-text { display: flex; flex: 1; flex-direction: column; }
+.fs-scroll .post-item .blog-post-inner { display: flex; flex: 1; flex-direction: column; }
+.fs-scroll .post-item .blog-post-inner > .button:last-child { margin-top: auto; align-self: flex-start; }
+.fs-scroll .post-item .text-center .blog-post-inner > .button:last-child { align-self: center; }
+
+/* Sliders: cross-fade (hero) */
+.flickity-enabled.fs-fade { display: block; white-space: normal; }
+.fs-fade > .flickity-viewport > .flickity-slider { display: grid; }
+.fs-fade > .flickity-viewport > .flickity-slider > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+  opacity: 0;
+  visibility: hidden;
+  /* keep the theme's hover transitions (transform, box-shadow) next to the fade */
+  transition: opacity .6s, visibility .6s, transform .6s, box-shadow .6s;
+}
+.fs-fade > .flickity-viewport > .flickity-slider > .is-selected { opacity: 1; visibility: visible; }
+
+.flickity-prev-next-button[hidden] { display: none; }
+.flickity-prev-next-button { z-index: 5; }
+
+/* Mobile sidebar sub menus */
+.sidebar-menu li.has-child > ul { display: none; flex-basis: 100%; }
+.sidebar-menu li.has-child.active > ul { display: block; }
+
+/* Header search overlay on small screens: above the header and floating buttons */
+.dgwt-wcas-overlay-mobile { position: fixed; z-index: 1000000000; }
+.header-search-icon .dgwt-wcas-search-icon { display: block; }
+.dgwt-wcas-overlay-mobile .dgwt-wcas-search-icon-arrow { display: none !important; }
+.dgwt-wcas-overlay-mobile .dgwt-wcas-sf-wrapp .dgwt-wcas-ico-magnifier { display: block !important; }
+
+/* The theme's slider loading spinner is normally removed by its script */
+.slider-wrapper > .loading-spin { display: none; }

@@ -1,0 +1,238 @@
+
+.woocommerce form .form-row .required { visibility: visible; }
+
+
+
+@font-face {
+				font-family: "fl-icons";
+				font-display: block;
+				src: url("../../fonts/fl-icons.eot");
+				src:
+					url("../../fonts/fl-icons.eot#iefix?v=3.20.13") format("embedded-opentype"),
+					url("../../fonts/fl-icons.woff2") format("woff2"),
+					url("../../fonts/fl-icons.ttf") format("truetype"),
+					url("../../fonts/fl-icons.woff") format("woff"),
+					url("../../images/theme/fl-icons.svg#fl-icons") format("svg");
+			}
+
+
+
+				.tiered-pricing-table tbody td {
+					padding: 10px;
+				}
+
+				.tiered-pricing-table th {
+					padding-left: 10px;
+				}
+			
+
+			.dgwt-wcas-ico-magnifier,.dgwt-wcas-ico-magnifier-handler{max-width:20px}.dgwt-wcas-search-wrapp{max-width:600px}.dgwt-wcas-st strong,.dgwt-wcas-sd strong{color:#dc3232}		
+
+		.dgwt-wcas-flatsome-up {
+			margin-top: -40vh;
+		}
+
+		#search-lightbox .dgwt-wcas-sf-wrapp input[type=search].dgwt-wcas-search-input {
+			height: 60px;
+			font-size: 20px;
+		}
+
+		#search-lightbox .dgwt-wcas-search-wrapp {
+			-webkit-transition: all 100ms ease-in-out;
+			-moz-transition: all 100ms ease-in-out;
+			-ms-transition: all 100ms ease-in-out;
+			-o-transition: all 100ms ease-in-out;
+			transition: all 100ms ease-in-out;
+		}
+
+		#search-lightbox .dgwt-wcas-sf-wrapp .dgwt-wcas-search-submit:before {
+			top: 21px;
+		}
+
+		.dgwt-wcas-overlay-mobile-on .mfp-wrap .mfp-content {
+			width: 100vw;
+		}
+
+		.dgwt-wcas-overlay-mobile-on .mfp-wrap,
+		.dgwt-wcas-overlay-mobile-on .mfp-close,
+		.dgwt-wcas-overlay-mobile-on .nav-sidebar {
+			display: none;
+		}
+
+		.dgwt-wcas-overlay-mobile-on .main-menu-overlay {
+			display: none;
+		}
+
+		.dgwt-wcas-open .header-search-dropdown .nav-dropdown {
+			opacity: 1;
+			max-height: inherit;
+			left: -15px !important;
+		}
+
+		.dgwt-wcas-open:not(.dgwt-wcas-theme-flatsome-dd-sc) .nav-right .header-search-dropdown .nav-dropdown {
+			left: auto;
+			/*right: -15px;*/
+		}
+
+		.dgwt-wcas-theme-flatsome .nav-dropdown .dgwt-wcas-search-wrapp {
+			min-width: 450px;
+		}
+
+		.header-search-form {
+			min-width: 250px;
+		}
+	
+
+:root :where(.wp-custom-css-00c2d490/* Thêm khoảng cách (padding) cho tất cả các bảng trên website */
+table td, 
+table th ){padding: 10px 14px !important;}
+
+
+
+		
+		#ilishmlscrhpuuwka		.tiered-pricing--active td {
+			background-color:  !important;
+		}
+	
+
+#text-1294145719 {
+  color: rgb(255,255,255);
+}
+#text-1294145719 > * {
+  color: rgb(255,255,255);
+}
+
+
+#col-1243850057 > .col-inner {
+  margin: 20px 0px 0px 0px;
+}
+@media (min-width:550px) {
+  #col-1243850057 > .col-inner {
+    margin: 100px 0px 0px 0px;
+  }
+}
+
+
+#col-981564967 > .col-inner {
+  margin: 0px 0px 0px 0px;
+}
+@media (min-width:550px) {
+  #col-981564967 > .col-inner {
+    margin: 100px 0px 0px 0px;
+  }
+}
+
+
+#text-3878315373 {
+  text-align: center;
+}
+
+
+#row-428071834 > .col > .col-inner {
+  padding: 0px 0px 50px 0px;
+}
+
+
+#section_402341728 {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color: rgb(1, 33, 104);
+}
+#section_402341728 .ux-shape-divider--top svg {
+  height: 50px;
+  --divider-top-width: 100%;
+}
+#section_402341728 .ux-shape-divider--bottom svg {
+  height: 150px;
+  --divider-width: 100%;
+}
+#section_402341728 .ux-shape-divider--bottom .ux-shape-fill {
+  fill: #0035a8;
+}
+@media (min-width:550px) {
+  #section_402341728 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  #section_402341728 .ux-shape-divider--top svg {
+    height: 80px;
+  }
+}
+
+
+                .phone-bar a,
+                #phone-vr .phone-vr-circle-fill,
+                #phone-vr .phone-vr-img-circle,
+                #phone-vr .phone-bar a {
+                    background-color: #ff6e00;
+                }
+
+                #phone-vr .phone-vr-circle-fill {
+                    opacity: 0.7;
+                    box-shadow: 0 0 0 0 #ff6e00;
+                }
+
+                .phone-bar2 a,
+                #phone-vr2 .phone-vr-circle-fill,
+                #phone-vr2 .phone-vr-img-circle,
+                #phone-vr2 .phone-bar a {
+                    background-color: ;
+                }
+
+                #phone-vr2 .phone-vr-circle-fill {
+                    opacity: 0.7;
+                    box-shadow: 0 0 0 0 ;
+                }
+
+                .phone-bar3 a,
+                #phone-vr3 .phone-vr-circle-fill,
+                #phone-vr3 .phone-vr-img-circle,
+                #phone-vr3 .phone-bar a {
+                    background-color: ;
+                }
+
+                #phone-vr3 .phone-vr-circle-fill {
+                    opacity: 0.7;
+                    box-shadow: 0 0 0 0 ;
+                }
+            
+
+                #contact-vr .phone-vr-circle-fill,
+                #contact-vr .phone-vr-img-circle {
+                    background-color: #0039bf;
+                }
+
+                #contact-vr .phone-vr-circle-fill {
+                    opacity: 0.7;
+                    box-shadow: 0 0 0 0 #0039bf;
+                }
+            
+
+                #button-contact-vr {
+                    transform: scale(0.9);
+                }
+            
+
+			.header-main .dgwt-wcas-search-wrapp.dgwt-wcas-layout-icon .dgwt-wcas-search-icon {
+				width: 16px;
+			}
+
+			.header-main .dgwt-wcas-search-wrapp.dgwt-wcas-layout-icon .dgwt-wcas-ico-magnifier-handler {
+				fill: hsla(0, 0%, 40%, .85);
+				max-width: 16px;
+			}
+
+			.header-main .dgwt-wcas-search-wrapp.dgwt-wcas-layout-icon .dgwt-wcas-ico-magnifier-handler:hover {
+				fill: hsla(0, 0%, 7%, .85);
+			}
+
+			.header-main.nav-dark .dgwt-wcas-search-wrapp.dgwt-wcas-layout-icon .dgwt-wcas-ico-magnifier-handler {
+				fill: hsla(0, 0%, 100%, .8);
+			}
+
+			.header-main.nav-dark .dgwt-wcas-search-wrapp.dgwt-wcas-layout-icon .dgwt-wcas-ico-magnifier-handler:hover {
+				fill: #ffffff;
+			}
+		
+.shop-page-title.featured-title .title-bg{background-image: url("../../images/2020/05/Slider-Ca-ngu-saku-2.jpg");}
+.shop-page-title.featured-title .title-bg{ background-image: url("../../images/2021/10/ca-chim-den-lam-sach-5-logo.jpg")!important;}
