@@ -360,7 +360,7 @@
     box.innerHTML =
       '<div class="row"><div class="large-7 col"><div class="woocommerce-order">' +
       '<p class="woocommerce-notice woocommerce-notice--success woocommerce-thankyou-order-received">Đơn hàng của bạn đã được tạo. ' +
-      'Hãy <strong>gửi email đơn hàng</strong> hoặc <strong>gọi hotline</strong> để Sài Thành Foods xác nhận đơn.</p>' +
+      'Hãy <strong>gửi email đơn hàng</strong> hoặc <strong>gọi hotline</strong> để hangdonglanh xác nhận đơn.</p>' +
       '<p><a class="button primary" href="' + escapeHtml(mailtoLink(order)) + '">Gửi email đơn hàng</a> ' +
       HOTLINES.map(function (h) { return '<a class="button secondary" href="tel:' + h[1] + '">' + h[0] + ': ' + h[2] + '</a>'; }).join(' ') + '</p>' +
       '<ul class="woocommerce-order-overview woocommerce-thankyou-order-details order_details">' +
